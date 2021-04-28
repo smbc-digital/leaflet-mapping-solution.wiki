@@ -9,7 +9,9 @@
 |  MapClickMinZoom |    int     | 0 |  The minimum zoom level where map clicks are allowed |
 |  DisplayOS1250 |    bool     | true |  Displays the Ordnance Survey 1250 dynamic map layer |
 |  DisplayBoundary |    bool     | true |  Displays the static Stockport boundary layer  |
-|  LayerMaxZoom |    int     | 2 |  Sets the maximum zoom level for a dynamic or static layer |
-|  LayerDisplayOverylay|    bool     | true |  **Not sure, check with Stephen** |
-|  LayerVisibleByDefault|    bool     | true |  Displays the layer on first load |
-|  LayerBaseUrl|    string     | `https://spatial.stockport.gov.uk/geoserver/wfs?service=WFS&version=1.1.0&request=GetFeature&typeName={typeName}&outputFormat=application/json&bbox={bbox},EPSG:4326&srsName=EPSG:4326` |  The base URL for fetching the data |
+
+## Default Dynamic/Static layer configuration values
+|  MaxZoom |    int     | 2 |  Sets the maximum zoom level for a dynamic or static layer |
+|  DisplayOverylay|    bool     | true |  **Not sure, check with Stephen** |
+|  VisibleByDefault|    bool     | true |  Displays the layer on first load |
+|  BaseUrl|    string     | `https://spatial.stockport.gov.uk/geoserver/wfs?service=WFS&version=1.1.0&request=GetFeature&typeName={typeName}&outputFormat=application/json&bbox={bbox},EPSG:4326&srsName=EPSG:4326` |  The base URL for fetching the data |
