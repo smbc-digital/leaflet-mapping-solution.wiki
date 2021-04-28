@@ -1,11 +1,14 @@
-## Gullies example
+## Heavily overridden example
 
 ```js
 export default {
     Map: {
         StartingLatLng: [53.391067, -2.1197936],
         StartingZoom: 2,
-        Class: ''
+        Class: '',
+        EnableLocateControl: false,
+        MapClickMinZoon: 12,
+        DisplayBoundary: false
     },
     DynamicData: 
     [
@@ -14,9 +17,24 @@ export default {
             typeName: 'highway_assets:gully_faults_live',
             layerOptions: {
                 onEachFeature: gulliesPopup,
+                maxZoom: 12,
                 pointToLayer: (feature, latlng) => {
                     return Leaflet.circleMarker (latlng, gulliesStyle (feature))
-                }
+                },
+            displayOverlay: false,
+            visibleByDefault: false
+            }
+        },
+        {
+            key: 'os1250_line',
+            layerOptions: {
+                minZoom: 18
+            }
+        },
+        {
+            key: 'os1250_text',
+            layerOptions: {
+                minZoom: 18
             }
         }
     ]
