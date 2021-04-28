@@ -1,0 +1,15 @@
+## Default Map configuration values
+
+|  Property | Type  | Default Value  | Description  |
+|--------------------------|-------|----------------|--------------|
+|  StartingLatLng |    int[]   | [53.3915, -2.125143] |  The co-ordinates the map is centred on for first load |
+|  StartingZoom |    int     | 12 |  The zoom level of the map on first load |
+|  EnableLocateControl |    bool     | true |  Allow the user to find their current location on the map |
+|  Class |    string     | govuk-grid-column-full smbc-map__container |  Stockport Design System classes for use with the map **These should only be overridden if the map should not use Design System styling eg. currently DTS Frontend maps can only use styleguideV2** |
+|  MapClickMinZoom |    int     | 0 |  The minimum zoom level where map clicks are allowed |
+|  DisplayOS1250 |    bool     | true |  Displays the Ordnance Survey 1250 dynamic map layer |
+|  DisplayBoundary |    bool     | true |  Displays the static Stockport boundary layer  |
+|  LayerMaxZoom |    int     | 2 |  Sets the maximum zoom level for a dynamic or static layer |
+|  LayerDisplayOverylay|    bool     | true |  **Not sure, check with Stephen** |
+|  LayerVisibleByDefault|    bool     | true |  Displays the layer on first load |
+|  LayerBaseUrl|    string     | `https://spatial.stockport.gov.uk/geoserver/wfs?service=WFS&version=1.1.0&request=GetFeature&typeName={typeName}&outputFormat=application/json&bbox={bbox},EPSG:4326&srsName=EPSG:4326` |  The base URL for fetching the data |
