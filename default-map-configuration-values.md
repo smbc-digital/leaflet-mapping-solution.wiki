@@ -18,3 +18,32 @@
 |  DisplayOverylay|    bool     | true |  **Not sure, check with Stephen** |
 |  VisibleByDefault|    bool     | true |  Displays the layer on first load |
 |  BaseUrl|    string     | `https://spatial.stockport.gov.uk/geoserver/wfs?service=WFS&version=1.1.0&request=GetFeature&typeName={typeName}&outputFormat=application/json&bbox={bbox},EPSG:4326&srsName=EPSG:4326` |  The base URL for fetching the data |
+
+## Default OS1250 line & text layers Dynamic Data objects
+
+```js
+{
+            key: 'os1250_line',
+            url: 'http://spatial.stockport.gov.uk/geoserver/wms?',
+            layerOptions: {
+                maxZoom: 20,
+                minZoom: 19,
+                layers: 'base_maps:os1250_line',
+                format: 'image/png',
+                transparent: true
+            },
+            displayOverlay: false
+        },
+        {
+            key: 'os1250_text',
+            url: 'http://spatial.stockport.gov.uk/geoserver/wms?',
+            layerOptions: {
+                maxZoom: 20,
+                minZoom: 19,
+                layers: 'base_maps:os1250_text',
+                format: 'image/png',
+                transparent: true
+            },
+            displayOverlay: false
+        }
+```
