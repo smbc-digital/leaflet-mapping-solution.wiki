@@ -11,6 +11,9 @@
 |  DisplayBoundary |    bool     | true |  Displays the static Stockport boundary layer  |
 
 ## Default Dynamic/Static layer configuration values
+
+|  Property | Type  | Default Value  | Description  |
+|--------------------------|-------|----------------|--------------|
 |  MaxZoom |    int     | 2 |  Sets the maximum zoom level for a dynamic or static layer |
 |  DisplayOverylay|    bool     | true |  **Not sure, check with Stephen** |
 |  VisibleByDefault|    bool     | true |  Displays the layer on first load |
