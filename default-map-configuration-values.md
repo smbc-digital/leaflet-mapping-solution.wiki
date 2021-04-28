@@ -2,7 +2,7 @@
 
 |  Property | Type  | Default Value  | Description  |
 |--------------------------|-------|----------------|--------------|
-|  StartingLatLng |    int[]   | [53.3915, -2.125143] |  The co-ordinates the map is centred on for first load |
+|  StartingLatLng |    float[ ]   | [53.3915, -2.125143] |  The co-ordinates the map is centred on for first load |
 |  StartingZoom |    int     | 12 |  The zoom level of the map on first load |
 |  EnableLocateControl |    bool     | true |  Allow the user to find their current location on the map |
 |  Class |    string     | govuk-grid-column-full smbc-map__container |  Stockport Design System classes for use with the map **These should only be overridden if the map should not use Design System styling eg. currently DTS Frontend maps can only use styleguideV2** |
