@@ -7,8 +7,8 @@
 |  EnableLocateControl |    bool     | true |  Allow the user to find their current location on the map |
 |  Class |    string     | govuk-grid-column-full smbc-map__container |  Stockport Design System classes for use with the map **These should only be overridden if the map should not use Design System styling eg. currently DTS Frontend maps can only use styleguideV2** |
 |  MapClickMinZoom |    int     | 0 |  The minimum zoom level where map clicks are allowed |
-|  DisplayOS1250 |    bool     | true |  Displays the Ordnance Survey 1250 dynamic map layer |
-|  DisplayBoundary |    bool     | true |  Displays the static Stockport boundary layer  |
+|  DisplayOS1250 |    bool     | true |  Toggles the Ordnance Survey 1250 dynamic map layer |
+|  DisplayBoundary |    bool     | true |  Toggles the static Stockport boundary layer  |
 
 ## Default Dynamic/Static layer configuration values
 
