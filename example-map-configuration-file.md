@@ -23,58 +23,17 @@ export default {
 }
 ```
 
-## Land Ownership example
+## Public Rights of Way example (No overrides required)
 ```js
 export default {
-    Map: {
-        StartingZoom: 17,
-        EnableLocateControl: false
-    },
     DynamicData: 
     [
         {
-            key: 'Leases',
-            typeName: 'land_ownership:leases',
+            key: 'Public Rights of Way',
+            typeName: 'highways:public_rights_of_way',
             layerOptions: {
-                onEachFeature: Leases_Popup,
-                style: Leasesstyle
-            }
-        },       
-        {
-            key: 'Council Owned Land',
-            typeName: 'land_ownership:council_owned_land',
-            layerOptions: {
-                onEachFeature: Land_Ownership_Popup,
-                style: LandOwnershipstyle
-            }
-        },
-        {
-            key: 'Council Owned Buildings',
-            typeName: 'land_ownership:smbc_buildings',
-            layerOptions: {
-                onEachFeature: Assets_Popup,
-                maxZoom: 9,
-                pointToLayer: (feature, latlng) => {
-                    return Leaflet.circleMarker(latlng, {
-                        radius: 8,
-                        fillColor: '#15863a',
-                        color: '#000',
-                        weight: 1,
-                        fillOpacity: 1
-                    })
-                },
-            }
-        },
-        {
-            key: 'os1250_line',
-            layerOptions: {
-                minZoom: 19
-            }
-        },
-        {
-            key: 'os1250_text',
-            layerOptions: {
-                minZoom: 19
+                onEachFeature: prowPopup,
+                style: prowStyle
             }
         }
     ]
