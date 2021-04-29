@@ -10,6 +10,9 @@ export default {
         MapClickMinZoon: 12,
         DisplayBoundary: false
     },
+    Tile: {
+         Token: 'token'
+    },
     DynamicData: 
     [
         {
