@@ -9,6 +9,7 @@
 |  MapClickMinZoom |    int     | 0 |  The minimum zoom level where map clicks are allowed |
 |  DisplayOS1250 |    bool     | true |  Toggles the Ordnance Survey 1250 dynamic map layer |
 |  DisplayBoundary |    bool     | true |  Toggles the static Stockport boundary layer  |
+|  EmbdeddedInMap |    bool     | false |  Specifies if the map is embedded within a form, This will capture the enter key on the search preventing the form from submitting  |
 
 ## Default Dynamic/Static layer configuration values
 
