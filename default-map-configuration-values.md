@@ -29,6 +29,12 @@ Tile: {}
 
 ## Default OS1250 line & text layers Dynamic Data objects
 
+Tile Object
+
+```
+DynamicDaya: [],
+StaticData: []
+```
 
 ## Default Dynamic/Static layer configuration values
 
