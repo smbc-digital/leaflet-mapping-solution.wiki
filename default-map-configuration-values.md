@@ -17,10 +17,10 @@ Map: {}
 |  DisplayBoundary |    bool     | true |  Toggles the static Stockport boundary layer  |
 |  EmbdeddedInMap |    bool     | false |  Specifies if the map is embedded within a form, This will capture the enter key on the search preventing the form from submitting  |
 
-Tile Object
+Tiles Object
 
 ```
-Tile: {}
+Tiles: {}
 ```
 
 |  Property | Type  | Default Value  | Description  |
@@ -29,7 +29,7 @@ Tile: {}
 
 ## Default OS1250 line & text layers Dynamic Data objects
 
-Tile Object
+Dynamic/Static Data Object
 
 ```
 DynamicDaya: [],
