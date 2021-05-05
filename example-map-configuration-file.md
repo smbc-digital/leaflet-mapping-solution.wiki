@@ -3,7 +3,8 @@
 ```js
 export default {
     Map: {
-        StartingLatLng: [53.391067, -2.1197936],
+        Latitude: 53.39205825732247,
+        Longitude: -2.1383008755576998,
         StartingZoom: 2,
         Class: '',
         EnableLocateControl: false,
@@ -47,6 +48,10 @@ export default {
 ## Public Rights of Way example (No overrides required)
 ```js
 export default {
+    Map: {},
+    Tiles: {
+        Token: 'token'
+    },
     DynamicData: 
     [
         {
