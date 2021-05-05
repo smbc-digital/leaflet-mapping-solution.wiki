@@ -1,4 +1,4 @@
-## Default Map configuration values
+## Default Configuration values
 
 Map Object - Must exist in the config even if no values are set
 
@@ -29,16 +29,14 @@ Tiles: {}
 |--------------------------|-------|-------|----------------|--------------|
 |  Token |    string | ✔️ |  ❌  |  Sets the mapbox tile token |
 
-## Default OS1250 line & text layers Dynamic Data objects
-
-Dynamic/Static Data Object
+Dynamic/Static Array Object
 
 ```
-DynamicData: [],
-StaticData: []
+DynamicData: [{}],
+StaticData: [{}]
 ```
 
-## Default Dynamic/Static layer configuration values
+### Default Dynamic/Static layer configuration values
 
 |  Property | Type  |  Required  | Default Value  | Description  |
 |--------------------------|-------|-------|----------------|--------------|
@@ -58,7 +56,7 @@ StaticData: []
 |  pointToLayer |    function     | ❌ | ❌ |  Used to add markers such as circles to points on a layer |
 
 
-### Default settings for the Ordnance Survey 1250 layers
+### Default objects for the Ordnance Survey 1250 layers
 
 ```js
 {
