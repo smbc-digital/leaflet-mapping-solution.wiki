@@ -7,7 +7,7 @@ Map: {}
 ```
 
 |  Property | Type  |  Required  | Default Value  | Description  |
-|--------------------------|-------|----------------|--------------|
+|--------------------------|-------|-------|----------------|--------------|
 |  Latitude |    float   |  ❌| 53.3915 |  The latitude co-ordinate the map is centred on for first load |
 |  Longitude |    float   |  ❌| -2.125143 |  The longitude co-ordinate the map is centred on for first load |
 |  StartingZoom |    int     |  ❌| 12 |  The zoom level of the map on first load |
