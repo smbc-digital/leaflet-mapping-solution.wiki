@@ -9,7 +9,8 @@ export default {
         Class: '',
         EnableLocateControl: false,
         MapClickMinZoon: 12,
-        DisplayBoundary: false
+        DisplayBoundary: false,
+        OS1250MinZoom: 18
     },
     Tiles: {
          Token: 'token'
@@ -27,18 +28,6 @@ export default {
                 },
             displayOverlay: false,
             visibleByDefault: false
-            }
-        },
-        {
-            key: 'os1250_line',
-            layerOptions: {
-                minZoom: 18
-            }
-        },
-        {
-            key: 'os1250_text',
-            layerOptions: {
-                minZoom: 18
             }
         }
     ]
