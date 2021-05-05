@@ -34,7 +34,7 @@ Tiles: {}
 Dynamic/Static Data Object
 
 ```
-DynamicDaya: [],
+DynamicData: [],
 StaticData: []
 ```
 
