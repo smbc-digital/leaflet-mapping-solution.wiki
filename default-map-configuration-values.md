@@ -1,6 +1,6 @@
 ## Default Configuration values
 
-Map Object - Must exist in the config even if no values are set
+### Map Object - Must exist in the config even if no values are set
 
 ```
 Map: {}
@@ -17,9 +17,9 @@ Map: {}
 |  DisplayOS1250 |    bool     | true |  Toggles the Ordnance Survey 1250 dynamic map layer |
 |  OS1250MinZoom |    int     | 19 |  The minimum zoom level for the Ordnance Survey 1250 dynamic map layer only |
 |  DisplayBoundary |    bool     | true |  Toggles the static Stockport boundary layer  |
-|  EmbdeddedInMap |    bool     | false |  Specifies if the map is embedded within a form, This will capture the enter key on the search preventing the form from submitting  |
+|  EmbeddedInMap |    bool     | false |  Specifies if the map is embedded within a form, This will capture the enter key on the search preventing the form from submitting  |
 
-Tiles Object
+### Tiles Object
 
 ```
 Tiles: {}
@@ -29,14 +29,14 @@ Tiles: {}
 |--------------------------|-------|-------|----------------|--------------|
 |  Token |    string | ✔️ |  ❌  |  Sets the mapbox tile token |
 
-Dynamic/Static Array Object
+### Dynamic/Static Array Object
 
 ```
 DynamicData: [{}],
 StaticData: [{}]
 ```
 
-### Default Dynamic/Static layer configuration values
+Default Dynamic/Static layer configuration values
 
 |  Property | Type  |  Required  | Default Value  | Description  |
 |--------------------------|-------|-------|----------------|--------------|
@@ -46,7 +46,7 @@ StaticData: [{}]
 |  displayOverlay|    bool     | ❌ | true |  **Not sure, check with Stephen** |
 |  visibleByDefault|    bool     | ❌ | true |  Displays the layer on first load |
 
-### Layer options values
+Layer options values
 
 |  Property | Type  |  Required  | Default Value  | Description  |
 |--------------------------|-------|-------|----------------|--------------|
