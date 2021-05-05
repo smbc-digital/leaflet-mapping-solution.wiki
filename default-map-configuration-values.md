@@ -1,6 +1,6 @@
 ## Default Map configuration values
 
-Map Object
+Map Object - Must exist in the config even if no values are set
 
 ```
 Map: {}
@@ -42,20 +42,20 @@ StaticData: []
 
 |  Property | Type  |  Required  | Default Value  | Description  |
 |--------------------------|-------|-------|----------------|--------------|
-|  Key |    string     | ✔️ |  ❌  |  The layer name as you want it to appear on the layer controls |
-|  TypeName |    string     | ✔️ |  ❌  |  The typeName of the geoserver map. This will be interpolated into the base url to obtain the layer data |
-|  LayerOptions |    {}     | ✔️ | ❌ |  Sets the options for a dynamic or static layer. The layer options are listed separately below |
-|  DisplayOverlay|    bool     | ❌ | true |  **Not sure, check with Stephen** |
-|  VisibleByDefault|    bool     | ❌ | true |  Displays the layer on first load |
+|  key |    string     | ✔️ |  ❌  |  The layer name as you want it to appear on the layer controls |
+|  typeName |    string     | ✔️ |  ❌  |  The typeName of the geoserver map. This will be interpolated into the base url to obtain the layer data |
+|  layerOptions |    {}     | ✔️ | ❌ |  Sets the options for a dynamic or static layer. The layer options are listed separately below |
+|  displayOverlay|    bool     | ❌ | true |  **Not sure, check with Stephen** |
+|  visibleByDefault|    bool     | ❌ | true |  Displays the layer on first load |
 
 ### Layer options values
 
 |  Property | Type  |  Required  | Default Value  | Description  |
 |--------------------------|-------|-------|----------------|--------------|
-|  MaxZoom |    int     | ❌ | 16 |  Sets the maximum zoom level for a dynamic or static layer |
-|  Style |    {} or function     | ❌ | ❌ |  CSS styles for polylines/polygons |
-|  OnEachFeature |    function     | ❌ | ❌ |  Function for displaying popups. Can be set in the config file or imported from a Popups file |
-|  PointToLayer |    function     | ❌ | ❌ |  Used to add markers such as circles to points on a layer |
+|  maxZoom |    int     | ❌ | 16 |  Sets the maximum zoom level for a dynamic or static layer |
+|  style |    {} or function     | ❌ | ❌ |  CSS styles for polylines/polygons |
+|  onEachFeature |    function     | ❌ | ❌ |  Function for displaying popups. Can be set in the config file or imported from a Popups file |
+|  pointToLayer |    function     | ❌ | ❌ |  Used to add markers such as circles to points on a layer |
 
 
 ### Default settings for the Ordnance Survey 1250 layers
