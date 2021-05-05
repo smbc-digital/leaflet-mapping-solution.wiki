@@ -6,18 +6,18 @@
 Map: {}
 ```
 
-|  Property | Type  | Default Value  | Description  |
+|  Property | Type  |  Required  | Default Value  | Description  |
 |--------------------------|-------|----------------|--------------|
-|  Latitude |    float   | 53.3915 |  The latitude co-ordinate the map is centred on for first load |
-|  Longitude |    float   | -2.125143 |  The longitude co-ordinate the map is centred on for first load |
-|  StartingZoom |    int     | 12 |  The zoom level of the map on first load |
-|  EnableLocateControl |    bool     | true |  Allow the user to find their current location on the map |
-|  Class |    string     | govuk-grid-column-full smbc-map__container |  Stockport Design System classes for use with the map **These should only be overridden if the map should not use Design System styling eg. currently DTS Frontend maps can only use styleguideV2** |
-|  MapClickMinZoom |    int     | 0 |  The minimum zoom level where map clicks are allowed |
-|  DisplayOS1250 |    bool     | true |  Toggles the Ordnance Survey 1250 dynamic map layer |
-|  OS1250MinZoom |    int     | 19 |  The minimum zoom level for the Ordnance Survey 1250 dynamic map layer only |
-|  DisplayBoundary |    bool     | true |  Toggles the Stockport boundary static layer  |
-|  EmbeddedInMap |    bool     | false |  Specifies if the map is embedded within a form, This will capture the enter key on the search preventing the form from submitting  |
+|  Latitude |    float   |  ❌| 53.3915 |  The latitude co-ordinate the map is centred on for first load |
+|  Longitude |    float   |  ❌| -2.125143 |  The longitude co-ordinate the map is centred on for first load |
+|  StartingZoom |    int     |  ❌| 12 |  The zoom level of the map on first load |
+|  EnableLocateControl |    bool     |  ❌| true |  Allow the user to find their current location on the map |
+|  Class |    string     |  ❌| govuk-grid-column-full smbc-map__container |  Stockport Design System classes for use with the map **These should only be overridden if the map should not use Design System styling eg. currently DTS Frontend maps can only use styleguideV2** |
+|  MapClickMinZoom |    int     |  ❌| 0 |  The minimum zoom level where map clicks are allowed |
+|  DisplayOS1250 |    bool     |  ❌| true |  Toggles the Ordnance Survey 1250 dynamic map layer |
+|  OS1250MinZoom |    int     |  ❌| 19 |  The minimum zoom level for the Ordnance Survey 1250 dynamic map layer only |
+|  DisplayBoundary |    bool     |  ❌| true |  Toggles the Stockport boundary static layer  |
+|  EmbeddedInMap |    bool     |  ❌| false |  Specifies if the map is embedded within a form, This will capture the enter key on the search preventing the form from submitting  |
 
 ### Tiles Object
 
