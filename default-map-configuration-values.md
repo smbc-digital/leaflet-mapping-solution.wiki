@@ -16,7 +16,7 @@ Map: {}
 |  MapClickMinZoom |    int     | 0 |  The minimum zoom level where map clicks are allowed |
 |  DisplayOS1250 |    bool     | true |  Toggles the Ordnance Survey 1250 dynamic map layer |
 |  OS1250MinZoom |    int     | 19 |  The minimum zoom level for the Ordnance Survey 1250 dynamic map layer only |
-|  DisplayBoundary |    bool     | true |  Toggles the static Stockport boundary layer  |
+|  DisplayBoundary |    bool     | true |  Toggles the Stockport boundary static layer  |
 |  EmbeddedInMap |    bool     | false |  Specifies if the map is embedded within a form, This will capture the enter key on the search preventing the form from submitting  |
 
 ### Tiles Object
