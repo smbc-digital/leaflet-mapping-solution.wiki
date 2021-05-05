@@ -10,7 +10,8 @@ export default {
         EnableLocateControl: false,
         MapClickMinZoon: 12,
         DisplayBoundary: false,
-        OS1250MinZoom: 18
+        OS1250MinZoom: 18,
+        EmbeddedInMap: true
     },
     Tiles: {
          Token: 'token'
