@@ -25,9 +25,9 @@ Tiles Object
 Tiles: {}
 ```
 
-|  Property | Type  | Default Value  | Description  |
-|--------------------------|-------|----------------|--------------|
-|  Token |    string |   |  Sets the mapbox tile token |
+|  Property | Type  |  Required  | Default Value  | Description  |
+|--------------------------|-------|-------|----------------|--------------|
+|  Token |    string | ✔️ |  ❌  |  Sets the mapbox tile token |
 
 ## Default OS1250 line & text layers Dynamic Data objects
 
