@@ -45,7 +45,6 @@ StaticData: []
 |  Key |    string     | ✔️ |  ❌  |  The layer name as you want it to appear on the layer controls |
 |  TypeName |    string     | ✔️ |  ❌  |  The typeName of the geoserver map. This will be interpolated into the base url to obtain the layer data |
 |  LayerOptions |    {}     | ✔️ | ❌ |  Sets the options for a dynamic or static layer. The layer options are listed separately below |
-
 |  DisplayOverlay|    bool     | ❌ | true |  **Not sure, check with Stephen** |
 |  VisibleByDefault|    bool     | ❌ | true |  Displays the layer on first load |
 
