@@ -17,7 +17,7 @@ Map: {}
 |  DisplayOS1250 |    bool     |  ❌| true |  Toggles the Ordnance Survey 1250 dynamic map layer |
 |  OS1250MinZoom |    int     |  ❌| 19 |  The minimum zoom level for the Ordnance Survey 1250 dynamic map layer only |
 |  DisplayBoundary |    bool     |  ❌| true |  Toggles the Stockport boundary static layer  |
-|  EmbeddedInMap |    bool     |  ❌| false |  Specifies if the map is embedded within a form, This will capture the enter key on the search preventing the form from submitting  |
+|  EmbeddedInForm |    bool     |  ❌| false |  Specifies if the map is embedded within a form, This will capture the enter key on the search preventing the form from submitting  |
 |  AllowMapClickAnywhere|    bool     |  ❌| false |  Toggles the ability for clicking anywhere on a map rather than on assets or polygons  |
 |  MapClickPopup|    function     |  ✔️ if AllowMapClickAnywhere is true | ❌ |  Specifies the content of the pop up for non-asset clicks  |
 
