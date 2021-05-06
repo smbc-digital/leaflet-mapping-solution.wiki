@@ -20,7 +20,7 @@ export default {
     [
         {
             key: 'Gullies',
-            typeName: 'highway_assets:gully_faults_live',
+            url: 'https://something',
             layerOptions: {
                 onEachFeature: gulliesPopup,
                 maxZoom: 12,
@@ -46,7 +46,7 @@ export default {
     [
         {
             key: 'Public Rights of Way',
-            typeName: 'highways:public_rights_of_way',
+            url: 'https://something',
             layerOptions: {
                 onEachFeature: prowPopup,
                 style: prowStyle
