@@ -43,7 +43,7 @@ Default Dynamic/Static layer configuration values
 |  Property | Type  |  Required  | Default Value  | Description  |
 |--------------------------|-------|-------|----------------|--------------|
 |  key |    string     | ✔️ |  ❌  |  The layer name as you want it to appear on the layer controls |
-|  typeName |    string     | ✔️ |  ❌  |  The typeName of the geoserver map. This will be interpolated into the base url to obtain the layer data |
+|  url |    string     | ✔️ |  ❌  |  The url of the geoserver map layer |
 |  layerOptions |    {}     | ✔️ | ❌ |  Sets the options for a dynamic or static layer. The layer options are listed separately below |
 |  displayOverlay|    bool     | ❌ | true |  **Not sure, check with Stephen** |
 |  visibleByDefault|    bool     | ❌ | true |  Displays the layer on first load |
@@ -53,6 +53,7 @@ Layer options values
 |  Property | Type  |  Required  | Default Value  | Description  |
 |--------------------------|-------|-------|----------------|--------------|
 |  maxZoom |    int     | ❌ | 16 |  Sets the maximum zoom level for a dynamic or static layer |
+|  minZoom |    int     | ❌ | ❌ |  Sets the minimum zoom level for a dynamic or static layer |
 |  style |    {} or function     | ❌ | ❌ |  CSS styles for polylines/polygons |
 |  onEachFeature |    function     | ❌ | ❌ |  Function for displaying popups. Can be set in the config file or imported from a Popups file |
 |  pointToLayer |    function     | ❌ | ❌ |  Used to add markers such as circles to points on a layer |
