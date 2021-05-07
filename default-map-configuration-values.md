@@ -10,7 +10,7 @@ Map: {}
 |--------------------------|-------|-------|----------------|--------------|
 |  Latitude |    float   |  ❌| 53.3915 |  The latitude co-ordinate the map is centred on for first load |
 |  Longitude |    float   |  ❌| -2.125143 |  The longitude co-ordinate the map is centred on for first load |
-|  StartingZoom |    int     |  ❌| 12 |  The zoom level of the map on first load |
+|  StartingZoom |    int     |  ❌| 12 |  The zoom level of the map on first load (only values between 12 and 20 will be applied) |
 |  EnableLocateControl |    bool     |  ❌| true |  Allow the user to find their current location on the map |
 |  Class |    string     |  ❌| govuk-grid-column-full smbc-map__container |  Stockport Design System classes for use with the map **These should only be overridden if the map should not use Design System styling eg. currently DTS Frontend maps can only use styleguideV2** |
 |  MapClickMinZoom |    int     |  ❌| 0 |  The minimum zoom level where map clicks are allowed |
