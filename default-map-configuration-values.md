@@ -45,7 +45,7 @@ Default Dynamic/Static layer configuration values
 |  key |    string     | ✔️ |  ❌  |  The layer name as you want it to appear on the layer controls |
 |  url |    string     | ✔️ |  ❌  |  The url of the geoserver map layer |
 |  layerOptions |    {}     | ✔️ | ❌ |  Sets the options for a dynamic or static layer. The layer options are listed separately below |
-|  displayOverlay|    bool     | ❌ | true |  **Not sure, check with Stephen** |
+|  displayInOverlay|    bool     | ❌ | true |  Includes a toggle in the layer overlays control to display or hide the layer |
 |  visibleByDefault|    bool     | ❌ | true |  Displays the layer on first load |
 
 Layer options values
