@@ -52,7 +52,7 @@ Layer options values
 
 |  Property | Type  |  Required  | Default Value  | Description  |
 |--------------------------|-------|-------|----------------|--------------|
-|  maxZoom |    int     | ❌ | 16 |  Sets the maximum zoom level for a dynamic or static layer |
+|  maxZoom |    int     | ❌ | 12 |  Sets the maximum zoom level for a dynamic or static layer |
 |  minZoom |    int     | ❌ | ❌ |  Sets the minimum zoom level for a dynamic or static layer |
 |  style |    {} or function     | ❌ | ❌ |  CSS styles for polylines/polygons |
 |  onEachFeature |    function     | ❌ | ❌ |  Function for displaying popups. Can be set in the config file or imported from a Popups file |
