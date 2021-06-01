@@ -11,7 +11,16 @@ export default {
         MapClickMinZoon: 12,
         DisplayBoundary: false,
         OS1250MinZoom: 18,
-        EmbeddedInMap: true
+        EmbeddedInMap: true,
+        OnMapClick: async (mapRef, event) => (
+          Leaflet.popup()
+            .setLatLng(event.latlng)
+            .setContent(await reportFloodPopup(event.latlng))
+            .openOn(mapRef.current)
+        ),
+        OnMapLoad: async (mapRef) => (
+          console.log('do some stuff on inital map load')
+        )   
     },
     Tiles: {
          Token: 'token'
