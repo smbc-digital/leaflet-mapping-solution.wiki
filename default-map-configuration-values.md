@@ -13,12 +13,12 @@ Map: {}
 |  StartingZoom |    int     |  ❌| 12 |  The zoom level of the map on first load (only values between 12 and 20 will be applied) |
 |  EnableLocateControl |    bool     |  ❌| true |  Allow the user to find their current location on the map |
 |  Class |    string     |  ❌| govuk-grid-column-full smbc-map__container |  Stockport Design System classes for use with the map **These should only be overridden if the map should not use Design System styling eg. currently DTS Frontend maps can only use styleguideV2** |
-|  MapClickMinZoom |    int     |  ❌| 0 |  The minimum zoom level where map clicks are allowed |
 |  DisplayOS1250 |    bool     |  ❌| true |  Toggles the Ordnance Survey 1250 dynamic map layer |
 |  OS1250MinZoom |    int     |  ❌| 19 |  The minimum zoom level for the Ordnance Survey 1250 dynamic map layer only |
 |  DisplayBoundary |    bool     |  ❌| true |  Toggles the Stockport boundary static layer  |
 |  EmbeddedInForm |    bool     |  ❌| false |  Specifies if the map is embedded within a form, This will capture the enter key on the search preventing the form from submitting  |
 |  OnMapClick |    function    |  ❌ | undefined |  Specifies a function to run when a user clicks on the map  |
+|  MapClickMinZoom |    int     |  ❌| 0 |  The minimum zoom level where map clicks are allowed. This is used in combination with the OnMapClick function above |
 |  OnMapLoad |    function     |  ❌ | undefined |  Specifies a function to run when the map it initally loaded  |
 
 ### Tiles Object
