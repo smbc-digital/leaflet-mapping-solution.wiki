@@ -17,9 +17,9 @@ Map: {}
 |  OS1250MinZoom |    int     |  ❌| 19 |  The minimum zoom level for the Ordnance Survey 1250 dynamic map layer only |
 |  DisplayBoundary |    bool     |  ❌| true |  Toggles the Stockport boundary static layer  |
 |  EmbeddedInForm |    bool     |  ❌| false |  Specifies if the map is embedded within a form, This will capture the enter key on the search preventing the form from submitting  |
-|  OnMapClick |    function    |  ❌ | undefined |  Specifies a function to run when a user clicks on the map  |
-|  MapClickMinZoom |    int     |  ❌| 0 |  The minimum zoom level where map clicks are allowed. This is used in combination with the OnMapClick function above |
-|  OnMapLoad |    function     |  ❌ | undefined |  Specifies a function to run when the map it initally loaded  |
+|  OnMapClick |    function    |  ❌ | undefined |  Specifies a function to run when a user clicks on the map. You are given access to the event and MapRef via the first/second paramter OnMapClick: async (mapRef, event) => ()  |
+|  MapClickMinZoom |    int     |  ❌| 0 |  The minimum zoom level where map clicks are allowed. This is used in combination with the OnMapClick function above.  |
+|  OnMapLoad |    function     |  ❌ | undefined |  Specifies a function to run when the map it initally loaded. You are given access to the MapRef via the first paramter OnMapLoad: async (mapRef) => ()  |
 
 ### Tiles Object
 
