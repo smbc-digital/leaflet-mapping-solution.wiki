@@ -15,6 +15,7 @@ export default {
         OnMapClick: async (mapRef, event) => (
           console.log('do some stuff when a user clicks on the map')
         ),
+        MapClickMinZoom: 10,
         OnMapLoad: async (mapRef) => (
           console.log('do some stuff on inital map load')
         )   
