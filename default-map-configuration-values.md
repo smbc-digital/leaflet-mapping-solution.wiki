@@ -18,8 +18,8 @@ Map: {}
 |  OS1250MinZoom |    int     |  ❌| 19 |  The minimum zoom level for the Ordnance Survey 1250 dynamic map layer only |
 |  DisplayBoundary |    bool     |  ❌| true |  Toggles the Stockport boundary static layer  |
 |  EmbeddedInForm |    bool     |  ❌| false |  Specifies if the map is embedded within a form, This will capture the enter key on the search preventing the form from submitting  |
-|  AllowMapClickAnywhere|    bool     |  ❌| false |  Toggles the ability for clicking anywhere on a map rather than on assets or polygons  |
-|  MapClickPopup|    function     |  ✔️ if AllowMapClickAnywhere is true | ❌ |  Specifies the content of the pop up for non-asset clicks  |
+|  OnMapClick |    function    |  ❌ | undefined |  Specifies a function to run when a user clicks on the map  |
+|  OnMapLoad |    function     |  ❌ | undefined |  Specifies a function to run when the map it initally loaded  |
 
 ### Tiles Object
 
