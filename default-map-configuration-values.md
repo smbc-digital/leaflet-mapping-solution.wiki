@@ -20,7 +20,7 @@ Map: {}
 |  OnMapClick |    function    |  ❌ | undefined |  Specifies a function to run when a user clicks on the map. You are given access to the event and MapRef via the first/second paramter OnMapClick: async (mapRef, event) => ()  |
 |  MapClickMinZoom |    int     |  ❌| 0 |  The minimum zoom level where map clicks are allowed. This is used in combination with the OnMapClick function above.  |
 |  OnMapLoad |    function     |  ❌ | undefined |  Specifies a function to run when the map it initally loaded. You are given access to the MapRef via the first paramter OnMapLoad: async (mapRef) => ()  |
-
+|  AllowZoomToLocationOnLoad |    bool|  ❌ | true |  If enabled will use query paramters lat/lng and zoom to move the map to a specific location on map load. Both lat and lng are required and zoom is optional. Zoom controls the zoom level which is to be set on movement to the given location. It defaults to **18** if not supplied. e.g. url.com/map?lat=53.3915&lng-2.125143&zoom=15  |
 ### Tiles Object
 
 ```
