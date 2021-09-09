@@ -8,3 +8,13 @@ The Leaflet Mapping Solution consists of a base solution to render a Leaflet map
 # Local Env
 
 You can override the Token used locally for the base map requests if you set an environment varibale called `LOCAL_BASEMAP_AUTH_TOKEN`
+
+Local running requires the Environment Variable ```LOCAL_BASEMAP_AUTH_TOKEN``` to be set, this enable base map tiles to be pulled when using ```localhost``` addresses. The relevant value can be found in secrets or request from BI/GIS colleagues.
+
+# How to run a specifc map locally
+
+Running locally, specifiy which map to run by changing the value of ```solution``` in ```webpack.dev.config.js```, the value should be match the folder name of the map you want to view from the ```Configuration``` folder. For example
+
+```
+const solution = 'streetlighting'
+```
