@@ -18,3 +18,5 @@ Running locally, specifiy which map to run by changing the value of ```solution`
 ```
 const solution = 'streetlighting'
 ```
+
+# Open at specfic lat/lng
