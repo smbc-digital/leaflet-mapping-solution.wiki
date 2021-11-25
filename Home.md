@@ -20,3 +20,10 @@ const solution = 'streetlighting'
 ```
 
 # Open at specfic lat/lng
+
+If you provide a `lat/lng` as a query paramter, on load, the map will start at those coordinates.
+You can also supply `zoom` but this is not required.
+```
+?lat=53.3915&lng=-2.125143
+?lat=53.3915&lng=-2.125143&zoom=15
+```
