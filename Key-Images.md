@@ -158,13 +158,31 @@ generateAreKeys generates a dictionary of keys and SVG rectangles which is rende
 
 ### Line Keys
 
-Point subKeys can also be used when one has pint to layers. This is an example from ***gritting***
+Line Sub Keys can also be used when one has line in layes layers. This is an example from ***gritting***
 
 ```javascript
 const GBKey = () => {
     return generatePointKeys(gritBoxColors)
 }
 ``
+
+As with area keys on specifieces the subKey in the layer configuration.
+
+```javascript
+
+{
+            key: 'Gritting Routes',
+            subKey: GRKey,
+            url: 'https://spatial.stockport.gov.uk/geoserver/wfs?service=WFS&version=1.1.0&request=GetFeature&typeName=highway_assets:gritting_routes&outputFormat=application/json&bbox={0},EPSG:4326&srsName=EPSG:4326',
+            layerOptions: {
+                onEachFeature: grittingroutesPopup,
+                maxZoom: 10,
+                style: grittingroutesStyle
+            },
+
+        },
+```
+
 ### Point Keys
 
 ```javascript
