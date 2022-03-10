@@ -156,7 +156,7 @@ generateAreKeys generates a dictionary of keys and SVG rectangles which is rende
 
 ![committees](https://user-images.githubusercontent.com/19569720/157665637-8936603f-27a6-49a5-b8b3-bc29a0f3f81e.png)
 
-*** Line Keys ***
+### Line Keys
 
 Point subKeys can also be used when one has pint to layers. This is an example from ***gritting***
 
@@ -165,8 +165,7 @@ const GBKey = () => {
     return generatePointKeys(gritBoxColors)
 }
 ``
-
-*** Point Keys ***
+### Point Keys
 
 ```javascript
 const GBKey = () => {
