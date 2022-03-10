@@ -1,9 +1,12 @@
+## Notes
 
+Created 2022-03-20 Last Modified 2022-03-09
+
+The American spelling 'color' is used in the code. Elsewhere 'colour' is used.
 
 ## Contents
 
-Created 2022-03-20 Last Modified 2022-03-09
-The American spelling 'color' is used in the code. Elsewhere 'colour' is used.
+
 
 1. [Default Keys](#Default-keys)
 2. [Custom Keys](#Custom-keys)
@@ -14,10 +17,10 @@ The American spelling 'color' is used in the code. Elsewhere 'colour' is used.
 
 ## Default keys
 
-By default the mapping application generates default keys. These are taken from the styles with in the configuration e.g.
+By default the mapping application generates default keys. These are taken from the styles within Styles/index.js the configuration e.g.
 
 ```JavaScript
-const greenbeltStyle = {
+    const greenbeltStyle = {
     color: '#b3de69',
     weight: 2,
     opacity: 0,
@@ -26,7 +29,7 @@ const greenbeltStyle = {
 }
 ```
 
-This wiil generate a svg color key of:
+This will generate a svg colour key of:
 
 ```xml
 <svg width="18" height="18"><title>Greenspace</title><rect x="2" y="2" width="14" height="14" style="stroke:rgba(85,255,85,0.4); stroke-width: 3px; fill:rgba(85,255,85,0.4)"></rect></svg>
@@ -91,11 +94,11 @@ id="svg8" >
 </g>
 </svg>`
 ```
-Here the the custom key is an SVG star and is set in the customKey
+Here the the custom key is an SVG star and is set in the customKey.
 
 ![customKeys](https://user-images.githubusercontent.com/19569720/157700909-20b2dbe7-693c-4f79-a0c4-8db1cf63cc18.png)
 
-Custom Keys Health Vistor Areas is a png, Early Years providers is the star svg shown above.
+Custom Keys where Health Visitor Areas is a .PNG, Early Years providers is the star SVG image shown above.
 
 ## Sub Keys
 
@@ -125,7 +128,7 @@ const FECKey = () => {
 }
 ```
 
-The dictionary of Committese is stored in the Styles folder
+The dictionary of Committees is stored in the Styles folder
 
 ```JavaScript
 const Committees = {
