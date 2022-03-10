@@ -3,6 +3,7 @@
 ## Contents
 
 Created 2022-03-20 Last Modified 2022-03-09
+The American spelling 'color' is used in the code. Elsewhere 'colour' is used.
 
 1. [Default Keys](#Default-keys)
 2. [Custom Keys](#Custom-keys)
@@ -120,7 +121,7 @@ const FECKey = () => {
 }
 ```
 
-The dictionary of Committes is stored in the Styles folder
+The dictionary of Committese is stored in the Styles folder
 
 ```JavaScript
 const Committees = {
@@ -196,8 +197,7 @@ const grittingRouteColors = {
 ![circleKeys](https://user-images.githubusercontent.com/19569720/157687853-4254a566-07dc-4aaa-94e5-f4686d877757.png)
 
 ### Point Keys
-
-Line Sub Keys can also be used when one has point markers in layers. This is an example from ***gritting***
+POint Sub Keys can also be used when one has point markers in layers. This is an example from ***gritting***
 
 ```javascript
 const GBKey = () => {
@@ -205,6 +205,7 @@ const GBKey = () => {
 }
 ```
 
+The colours are stored styles.
 
 ```javascript
 const gritBoxColors ={
