@@ -158,15 +158,15 @@ generateAreKeys generates a dictionary of keys and SVG rectangles which is rende
 
 ### Line Keys
 
-Line Sub Keys can also be used when one has line in layes layers. This is an example from ***gritting***
+Line Sub Keys can also be used when one has line markers in layers. This is an example from ***gritting***
 
 ```javascript
 const GBKey = () => {
     return generatePointKeys(gritBoxColors)
 }
-``
+```
 
-As with area keys on specifieces the subKey in the layer configuration.
+As with area keys on specified the subKey in the layer configuration.
 
 ```javascript
 
@@ -183,10 +183,39 @@ As with area keys on specifieces the subKey in the layer configuration.
         },
 ```
 
+gritiingRouteColors are defined in the Styles/index.js
+
+```javascript
+const grittingRouteColors = {
+     'Trailer' : '#ffff99',
+     'Supervisor' : '#6a3d9a',
+     'Primary' : '#e31a1c',
+     'Other' : '#33a02c'        
+}
+```
+![circleKeys](https://user-images.githubusercontent.com/19569720/157687853-4254a566-07dc-4aaa-94e5-f4686d877757.png)
+
 ### Point Keys
+
+Line Sub Keys can also be used when one has point markers in layers. This is an example from ***gritting***
 
 ```javascript
 const GBKey = () => {
     return generatePointKeys(gritBoxColors)
 }
 ```
+
+
+```javascript
+const gritBoxColors ={
+        'highway': '#ff7f00',
+        'car park': '#3f007d'
+    }
+
+```
+
+The keys display as follows
+
+![circleKeys](https://user-images.githubusercontent.com/19569720/157691056-656c9bcd-5e4b-4653-ac96-0468edfc7605.png)
+
+
