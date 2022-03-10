@@ -15,7 +15,7 @@ const greenbeltStyle = {
 
 This wiil generate a svg color key of 
 ```xml
-<svg width="18" height="18"><title>Key: ${layer.key}</title><description><rect x="2" y="2" width="14" height="14" style="${inlineStyle}" /></svg>
+<svg width="18" height="18"><title>Key: ${layer.k</title><rect x="2" y="2" width="14" height="14" style="stroke:${borderColor}; stroke-width: 3px; fill:${fillColor};" /></svg>
 ```
 
 
