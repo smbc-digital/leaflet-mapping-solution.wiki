@@ -93,6 +93,10 @@ id="svg8" >
 ```
 Here the the custom key is an SVG star and is set in the customKey
 
+![customKeys](https://user-images.githubusercontent.com/19569720/157700909-20b2dbe7-693c-4f79-a0c4-8db1cf63cc18.png)
+
+Custom Keys Health Vistor Areas is a png, Early Years providers is the star svg shown above.
+
 ## Sub Keys
 
 Subkeys are specified in the layer configuration 
