@@ -1,3 +1,16 @@
+
+
+## Contents
+
+Created 2022-03-20 Last Modified 2022-03-09
+
+1. [Default Keys](#Default-keys)
+2. [Custom Keys](#Custom-keys)
+3. [Subkeys](#Sub-keys)
+   1. [Area Keys](#Area-Keys)
+   2. [Line Keys](#Line-Keys)
+   3. [Point Keys](#Point-Keys)
+
 ## Default keys
 
 By default the mapping application generates default keys. These are taken from the styles with in the configuration e.g.
@@ -83,7 +96,7 @@ Here the the custom key is an SVG star and is set in the customKey
 
 Subkeys are specified in the layer configuration 
 
-### AreaKeys
+### Area Keys
 
 ```JavaScript
  {
@@ -143,7 +156,20 @@ generateAreKeys generates a dictionary of keys and SVG rectangles which is rende
 
 ![committees](https://user-images.githubusercontent.com/19569720/157665637-8936603f-27a6-49a5-b8b3-bc29a0f3f81e.png)
 
-*** Geneate Line Keys
+*** Line Keys ***
 
+Point subKeys can also be used when one has pint to layers. This is an example from ***gritting***
 
-*** Generate Circle Keys
+```javascript
+const GBKey = () => {
+    return generatePointKeys(gritBoxColors)
+}
+``
+
+*** Point Keys ***
+
+```javascript
+const GBKey = () => {
+    return generatePointKeys(gritBoxColors)
+}
+```
