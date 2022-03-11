@@ -16,6 +16,9 @@ The American spelling 'color' is used in the JavaScript  and styling code. Elsew
 
 ## Introduction
 
+![early-years](https://user-images.githubusercontent.com/19569720/157862554-b925aa7e-e358-4b40-ac8f-1241fe1074de.png)
+
+
 Layers contain coloured area, lines and point features such as Green Belt, Flooding, Building and smaller items such as street lights and gritting bins. The aim of this work is to provide keys in the colour and shape of these features in the show layers next to the checkboxes that control the visibility of the layer. These improves the readability of the map.
 
 ## Default keys
