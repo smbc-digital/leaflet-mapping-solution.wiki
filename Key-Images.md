@@ -2,18 +2,21 @@
 
 Created 2022-03-20 Last Modified 2022-03-09
 
-The American spelling 'color' is used in the code. Elsewhere 'colour' is used.
+The American spelling 'color' is used in the JavaScript  and styling code. Elsewhere 'colour' is used.
+
 
 ## Contents
-
-
-
-1. [Default Keys](#Default-keys)
-2. [Custom Keys](#Custom-keys)
-3. [Subkeys](#Sub-keys)
+1. [Introduction](#Introduction)
+2. [Default Keys](#Default-keys)
+3. [Custom Keys](#Custom-keys)
+4. [Subkeys](#Sub-keys)
    1. [Area Keys](#Area-Keys)
    2. [Line Keys](#Line-Keys)
    3. [Point Keys](#Point-Keys)
+
+## Introduction
+
+Layers contain coloured area, lines and point features such as Green Belt, Flooding, Building and smaller items such as street lights and gritting bins. The aim of this work is to provide keys in the colour and shape of these features in the show layers next to the checkboxes that control the visibility of the layer. These improves the readability of the map.
 
 ## Default keys
 
@@ -128,7 +131,7 @@ const FECKey = () => {
 }
 ```
 
-The dictionary of Committees is stored in the Styles folder
+The dictionary of Committees is stored in index.js the Styles folder
 
 ```JavaScript
 const Committees = {
@@ -142,7 +145,7 @@ const Committees = {
 }
 ```
 
-generateAreKeys generates a dictionary of keys and SVG rectangles which is rendered as follows:
+**generateAreKeys** generates a dictionary of keys and SVG rectangles which is rendered as follows:
 
 ```html
 <div class="smbc-control-layers__layer">
@@ -170,7 +173,7 @@ Line Sub Keys can also be used when one has line markers in layers. This is an e
 
 ```javascript
 const GBKey = () => {
-    return generatePointKeys(gritBoxColors)
+    return generateLineKeys(gritBoxColors)
 }
 ```
 
@@ -204,7 +207,7 @@ const grittingRouteColors = {
 ![circleKeys](https://user-images.githubusercontent.com/19569720/157687853-4254a566-07dc-4aaa-94e5-f4686d877757.png)
 
 ### Point Keys
-POint Sub Keys can also be used when one has point markers in layers. This is an example from ***gritting***
+Point Sub Keys can also be used when one has point markers in layers. This is an example from **gritting**
 
 ```javascript
 const GBKey = () => {
@@ -212,7 +215,7 @@ const GBKey = () => {
 }
 ```
 
-The colours are stored styles.
+The colours are stored in **./Styleindex.js**.
 
 ```javascript
 const gritBoxColors ={
@@ -222,7 +225,7 @@ const gritBoxColors ={
 
 ```
 
-The keys display as follows
+The keys are displayed as follows:
 
 ![circleKeys](https://user-images.githubusercontent.com/19569720/157691056-656c9bcd-5e4b-4653-ac96-0468edfc7605.png)
 
