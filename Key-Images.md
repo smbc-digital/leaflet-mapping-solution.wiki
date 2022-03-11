@@ -156,7 +156,7 @@ const Committees = {
 'Education' :'<svg width="18" height="18"><title>Education</title><rect x="2" y="2" width="14" height="14" style="stroke:rgba(255,175,95,0.4); stroke-width: 3px; fill:rgba(255,175,95,0.4)"></rect></svg>'
 'Greenspace' :'<svg width="18" height="18"><title>Greenspace</title><rect x="2" y="2" width="14" height="14" style="stroke:rgba(85,255,85,0.4); stroke-width: 3px; fill:rgba(85,255,85,0.4)"></rect></svg>'
 'Highways' :'<svg width="18" height="18"><title>Highways</title><rect x="2" y="2" width="14" height="14" style="stroke:rgba(50,85,255,0.4); stroke-width: 3px; fill:rgba(50,85,255,0.4)"></rect></svg>'
-'Social Services' :'<svg width="18" height="18"><title>Social Services</title><rect x="2" y="2" width="14" height="14" style="stroke:rgba(200,140,255,0.4); stroke-width: 3px; fill:rgba(200,140,255,0.4)"></rect></svg>''
+'Social Services' :'<svg width="18" height="18"><title>Social Services</title><rect x="2" y="2" width="14" height="14" style="stroke:rgba(200,140,255,0.4); stroke-width: 3px; fill:rgba(200,140,255,0.4)"></rect></svg>'
 'Stockport Homes' : '<svg width="18" height="18"><title>Stockport Homes</title><rect x="2" y="2" width="14" height="14" style="stroke:rgba(215,0,0,0.4); stroke-width: 3px; fill:rgba(215,0,0,0.4)"></rect></svg>'
 'Strategic Housin' : '<svg width="18" height="18"><title>Strategic Housing</title><rect x="2" y="2" width="14" height="14" style="stroke:rgba(21,235,246,0.4); stroke-width: 3px; fill:rgba(21,235,246,0.4)"></rect></svg>'
 'Not Assigned' : '<svg width="18" height="18"><title>Not Assigned</title><rect x="2" y="2" width="14" height="14" style="stroke:rgba(0,0,0,0.4); stroke-width: 3px; fill:rgba(0,0,0,0.4)"></rect></svg>'
@@ -164,7 +164,6 @@ const Committees = {
 }
 ```
 which is rendered as follows:
-
 
 ```html
 <div class="smbc-control-layers__layer">
