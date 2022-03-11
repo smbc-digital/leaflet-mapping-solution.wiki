@@ -134,7 +134,7 @@ const FECKey = () => {
 }
 ```
 
-The dictionary of Committees is stored in index.js the Styles folder
+The dictionary of Committees is stored in index.js the Styles folder.
 
 ```JavaScript
 const Committees = {
@@ -148,7 +148,7 @@ const Committees = {
 }
 ```
 
-**generateAreKeys** generates a dictionary of keys and SVG rectangles 
+From this**generateAreKeys** generates a dictionary of keys and SVG rectangles:
 
 ```JavaScript
 {
@@ -183,7 +183,7 @@ which is rendered as follows:
 ```
 
 
-![committees](https://user-images.githubusercontent.com/19569720/157665637-8936603f-27a6-49a5-b8b3-bc29a0f3f81e.png)
+![Commuttes Keys](https://user-images.githubusercontent.com/19569720/157665637-8936603f-27a6-49a5-b8b3-bc29a0f3f81e.png)
 
 ### Line Keys
 
