@@ -2,7 +2,7 @@ The Leaflet Mapping Solution is a client-side application, built in React.js, wh
 
 - See [README.md](https://github.com/smbc-digital/leaflet-mapping-solution#readme) for how to use/launch locally
 
-### Contents
+## Contents
 - [Create a Map](#create-a-map)
 - [Open map at Lat/Lng](#open-map-at-specific-latitudelongitude)
 
