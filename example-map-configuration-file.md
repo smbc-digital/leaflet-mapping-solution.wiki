@@ -23,6 +23,10 @@ export default {
     Tiles: {
          Token: 'token'
     },
+    LayerControlOptions: {
+      keyGraphic: true,
+      groupCheckboxes: true
+    },
     DynamicData: 
     [
         {
