@@ -1,29 +1,39 @@
-# Leaflet Mapping Solution
+The Leaflet Mapping Solution is a client-side application, built in React.js, which sits between a [GeoServer](https://geoserver.org/) and [Leaflet.js](https://leafletjs.com/index.html). It consists of a base solution to render a map, which can be configured. Each map is a "config" folder stored in the [Configuration](https://github.com/smbc-digital/leaflet-mapping-solution/tree/master/Configuration) folder, within the repository, which gets bundled through WebPack and deployed to each individual map's S3 bucket through GitHub Actions.
 
-The Leaflet Mapping Solution consists of a base solution to render a Leaflet map which can be configured for each map type.
+- See [README.md](https://github.com/smbc-digital/leaflet-mapping-solution#readme) for how to use/launch locally
 
-- [Default map configuration values](https://github.com/smbc-digital/leaflet-mapping-solution/wiki/default-map-configuration-values)
+### Contents
+- [Create a Map](#create-a-map)
+- [Open map at Lat/Lng](#open-map-at-specific-latitudelongitude)
+
+
+## Create a map
+1) Add ./Configuration/**example-map** folder to the solution _( where **example-map** is the name of your new map that will resolve to that url )_
+2) Add ./Configuration/example-map/**index.js** file to that map folder. As a minimum map, the index.js file must have a default JavaScript object being exported. eg.
+
+```
+export default {
+  Map: {},
+  Tiles: { Token: 'see README for info on getting the token you need ' },
+  DynamicData: [
+    {
+      key: "My New Layer",
+      url: "https://my.geoserver.location?queryForSpecificMap",
+      layerOptions: {
+        style: 'and other things, see other sections for "how to" '
+      }
+    }
+  ]
+}
+```
+Read more at:
+- [Default map configuration values](https://github.com/smbc-digital/leaflet-mapping-solution/wiki/Map-Configuration-(-Default-Values-))
 - [Example map configuration file](https://github.com/smbc-digital/leaflet-mapping-solution/wiki/example-map-configuration-file)
 
-# Local Env
 
-You can override the Token used locally for the base map requests if you set an environment varibale called `LOCAL_BASEMAP_AUTH_TOKEN`
+## Open map at specific latitude/longitude
 
-Local running requires the Environment Variable ```LOCAL_BASEMAP_AUTH_TOKEN``` to be set, this enable base map tiles to be pulled when using ```localhost``` addresses. The relevant value can be found in secrets or request from BI/GIS colleagues.
-
-# How to run a specifc map locally
-
-Running locally, specifiy which map to run by changing the value of ```solution``` in ```webpack.dev.config.js```, the value should be match the folder name of the map you want to view from the ```Configuration``` folder. For example
-
+If you provide a `lat/lng` as a query parameter, the map will load at those coordinates.
 ```
-const solution = 'streetlighting'
-```
-
-# Open at specfic lat/lng
-
-If you provide a `lat/lng` as a query paramter, on load, the map will start at those coordinates.
-You can also supply `zoom` but this is not required.
-```
-?lat=53.3915&lng=-2.125143
-?lat=53.3915&lng=-2.125143&zoom=15
+https://maps.stockport.gov.uk/example-map?lat=53.391&lng=-2.125
 ```
