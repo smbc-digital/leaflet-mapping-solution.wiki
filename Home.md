@@ -120,7 +120,7 @@ import { variable_name_for_layer_style } from "./Styles";
 
 
 ## Add Popup
-Very similar to how the "Styles" is working.
+Very similar to how the "Styles" is working.  Based on the Leaflet "onEachFeature" function which allows us to pass a function to the layer, based on the features within.
 1) Add ./Configuration/example-map/**Popups** folder to the solution in your example-map folder
 2) Add ./Configuration/example-map/Popups/**index.js** file to the Popups folder
 3) Add `const feature_name_popup = (feature, layer) => { }` which will be a function binding a smbc-styled popup to the layer. eg.
