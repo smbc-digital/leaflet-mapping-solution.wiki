@@ -120,9 +120,48 @@ import { variable_name_for_layer_style } from "./Styles";
 
 
 ## Add Popup
+Very similar to how the "Styles" is working.
 1) Add ./Configuration/example-map/**Popups** folder to the solution in your example-map folder
-2) Add ./Configuration/example-map/Popups/index.js file to the Popups folder
+2) Add ./Configuration/example-map/Popups/**index.js** file to the Popups folder
+3) Add `const feature_name_popup = (feature, layer) => { }` which will be a function binding a smbc-styled popup to the layer. eg.
+```
+const feature_name_popup= (feature, layer) => {
+  const content = `<div class="smbc-map__item">
+    <div class="smbc-map__item__header__block">
+      <i class="fas fa-{layer-symbol} smbc-map__item__header__block__icon" aria-hidden="true"></i>
+      <span class="smbc-map__item__header__block__title">Title of popup for this Layer</span>
+    </div>
+    <div class="smbc-map__item__body">
+      <p>Key 01: ${feature.properties.value01}</p>
+      <p>Key 02: ${feature.properties.value02}</p>
+    </div>
+  </div>`
+ 
+  layer.bindPopup(content)
+ }
+```
 
+```
+export {
+  feature_name_popup
+}
+```
+
+This can then be imported into you map configuration file 'index.js', and used in the layerOptions.style property. eg.
+
+```
+import { feature_name_popup} from "./Popups";
+```
+
+```
+{
+  key: "Title of Layer",
+  url: "https://my.website.co.uk/geoserver...",
+  layerOptions: {
+    onEachFeature: feature_name_popup
+  }
+}
+```
 
 
 ## Open map at specific latitude/longitude
