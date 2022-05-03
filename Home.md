@@ -4,6 +4,8 @@ The Leaflet Mapping Solution is a client-side application, built in React.js, wh
 
 ## Contents
 - [Create a Map](#create-a-map)
+- [Add Style](#add-style)
+- [Add Popup](#add-popup)
 - [Open map at Lat/Lng](#open-map-at-specific-latitudelongitude)
 
 
@@ -31,8 +33,99 @@ Read more at:
 - [Example map configuration file](https://github.com/smbc-digital/leaflet-mapping-solution/wiki/Map-Configuration-(-examples-))
 
 
-## Open map at specific latitude/longitude
 
+## Add Style
+1) Add ./Configuration/example-map/**Styles** folder to the solution in your example-map folder
+2) Add ./Configuration/example-map/Styles/**index.js** file to the Styles folder
+3) Typically you would define a `const variable_name_for_layer_style = { }` object with css key-value pairs, and then at the bottom of the file add an export statement. eg.
+```
+const variable_name_for_layer_style = {
+  color: '#000000',
+  weight: 2,
+  opacity: 1,
+  fillColor: '#08519c',
+  fillOpacity: 0.25
+}
+```
+
+```
+export {
+  variable_name_for_layer_style
+}
+```
+
+This can then be imported into you map configuration file 'index.js', and used in the layerOptions.style property. eg.
+
+```
+import { variable_name_for_layer_style } from "./Styles";
+```
+
+```
+{
+  key: "Title of Layer",
+  url: "https://my.website.co.uk/geoserver...",
+  layerOptions: {
+    style: variable_name_for_layer_style
+  }
+}
+```
+
+### Style as a function
+The style object we wrote before could be a function, taking in some information from the feature within a layer, and thus determining a different style set, or individual property.
+eg.
+
+```
+function getColor_byFeatureType(type) {
+  switch  (type) {
+    case 'FeatureType01':
+      return '#8dd3c7';
+    case 'FeatureType02':
+      return '#80b1d3';
+  }
+}
+
+function variable_name_for_layer_style(feature) {
+  return {
+    color: getColor_byFeatureType(feature.properties.type),
+    weight: 2,
+    opacity: 1,
+    fillColor: getColor_byFeatureType(feature.properties.type),
+    fillOpacity: 0.25
+  }
+}
+```
+
+```
+export {
+  variable_name_for_layer_style
+}
+```
+
+Then when we use this in the map configuration file as before. This will pick up the information for the layer based on the feature.properties that are 
+returned from the call to the GeoServer.
+
+```
+import { variable_name_for_layer_style } from "./Styles";
+```
+
+```
+{
+  key: "Title of Layer",
+  url: "https://my.website.co.uk/geoserver...",
+  layerOptions: {
+    style: variable_name_for_layer_style
+  }
+}
+```
+
+
+## Add Popup
+1) Add ./Configuration/example-map/**Popups** folder to the solution in your example-map folder
+2) Add ./Configuration/example-map/Popups/index.js file to the Popups folder
+
+
+
+## Open map at specific latitude/longitude
 If you provide a `lat/lng` as a query parameter, the map will load at those coordinates.
 ```
 https://maps.stockport.gov.uk/example-map?lat=53.391&lng=-2.125
