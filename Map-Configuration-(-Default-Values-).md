@@ -1,5 +1,3 @@
-## Default Configuration values
-
 ### Map Object - Must exist in the config even if no values are set
 
 ```
