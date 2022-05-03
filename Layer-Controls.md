@@ -6,18 +6,20 @@ The default configuration being passed to this extension is set in the app [Conf
 const defaultLayerControlOptions = {
   collapsed: true, // Initial state of the controls box
   position: 'topright', //  Possible values are 'topleft', 'topright', 'bottomleft' or 'bottomright'.
-  autoZIndex: true, // If true this will assign zIndexes in increasing order to all of the layers so that the order is preserved
-  groupCheckboxes: false, // Custom function within 'our' extension which allows for all layers in a group to be toggled on/off with one input/checkbox
+  autoZIndex: true, // Will assign zIndexes in increasing order to the layers so the order is preserved
+  groupCheckboxes: false, // Allows for all layers in a group to be toggled on/off with one input/checkbox
   keyGraphic: false // Custom function to add keys to the title of layers within the control box
 }
 ```
 
 
-## Contents
+## Content
 * [Opting Out](#opting-out)
 * [Group Checkboxes](#group-checkboxes)
 * [Keys](#Keys)
     * [Opt in](#opt-in)
+    * [Opt Out](#opt-out)
+    * [Default Style](#default-style)
 
 
 ## Opting Out
@@ -63,8 +65,12 @@ export default {
 
 
 ## Keys
+If "opted in" ( see below ) to use "keys" this will call the addKeyGraphicsToOverlays method within the [Controls](https://github.com/smbc-digital/leaflet-mapping-solution/blob/master/src/Controls/index.js) of the app.
 
-By default the mapping application generates default keys. These are taken from the styles within Styles/index.js the configuration e.g.
+This will, in turn, decide what the key is to use based on the layerOptions object of the layer. This happens in the [Helpers](https://github.com/smbc-digital/leaflet-mapping-solution/blob/master/src/Helpers/index.js) keyByType method. Currently there are only four cases possible for this to determine what key to display.
+
+Keys are determined from the style added to the map layer. Often, this style is an imported object from the "./Styles" folder within the map folder.  However, sometimes, the style can be a function, based on some feature within the layer.  It would be overly complicated to assess what features exist within a complete map layer, and render keys based on that, so the decision was taken to create simple objects to specify what key to use, when the style for the layer is in fact a function.
+
 
 ### Opt in
 Specify a flag within **`LayerControlOptions: { keyGraphic: true }`** to allow the application to build default keys ( images/svg's to the left of your layer name ). eg.
@@ -84,18 +90,64 @@ Specify a flag within **`LayerControlOptions: { keyGraphic: true }`** to allow t
 }
 ```
 
-
-This will generate a svg colour key of:
-
-```xml
-<svg width="18" height="18"><title>Greenspace</title><rect x="2" y="2" width="14" height="14" style="stroke:; stroke-width: 3px; fill:"></rect></svg>
+### Opt Out
+Even if the full map configuration has opted in to use "keys" on most of it's layers, you can individually opt each layer out of using "keys", if you would like. eg.
+```
+  Map: {},
+  Tiles: { Token: 'see README for info on getting the token you need ' },
+  LayerControlOptions: { keyGraphic: true },
+  DynamicData: [
+    {
+      key: "My New Layer",
+      url: "https://my.geoserver.location?queryForSpecificMap",
+      layerOptions: {
+        key: false,
+        style: 'and other things, see other sections for "how to" '
+      }
+    }
+  ]
+}
 ```
 
-If there is a point to layer in the configuration it will generate a circle
+### Default Style
+If the layer has an object for it's style, then the default style will be a square, if the layer has a layerOptions.pointToLayer funtion, it will be a circle. eg.
 
+**Square**
 ```
-<svg width="18" height="18"><title>Key: Council Owned Buildings</title><circle cx="9" cy="9" r="6" style="stroke:; stroke-width: 3px; fill:;"></circle></svg>
+export default {
+  Map: {},
+  Tiles: { Token: 'see README for info on getting the token you need ' },
+  DynamicData: [
+    {
+      key: "My New Layer",
+      url: "https://my.geoserver.location?queryForSpecificMap",
+      layerOptions: {
+        style: layer_style_object
+      }
+    }
+  ]
+}
 ```
 
-## Custom Keys
+**Circle**
+```
+export default {
+  Map: {},
+  Tiles: { Token: 'see README for info on getting the token you need ' },
+  DynamicData: [
+    {
+      key: "My New Layer",
+      url: "https://my.geoserver.location?queryForSpecificMap",
+      layerOptions: {
+        style: layer_style_object,
+        pointToLayer: (_, latlng) => {
+          return Leaflet.circlemarker(latlng)
+        }
+      }
+    }
+  ]
+}
+```
+
+
 
