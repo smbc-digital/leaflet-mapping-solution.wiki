@@ -305,3 +305,22 @@ The style to use for the inline SVG style is a fairly straightforward translatio
 
   return inlineStyle
 ```
+An SVG element can have style property set within.  This would/should mirror the style from the layer's style object.
+
+|  CSS   | SVG  | Translates to  |
+|--------|------|----------|
+| color  |stroke|  Border |
+|--------|------|----------|
+| weight |stroke-width|Border Width|
+|--------|-------|-----|
+|opacity |stroke-opacity| Border Opacity|
+|--------|-------|------|
+| dashArray | stroke-dasharray | Dash |
+|--------|-------|-------|
+| fillOpacity  | fill-opacity | Fill Opacity |
+|--------|-------|-------|
+| fillColor | fill | Fill Colour |
+|--------|-------|-------|
+
+
+eg. <svg><square style="fill"/></svg>
