@@ -24,6 +24,7 @@ const defaultLayerControlOptions = {
     * [Polyline](#polyline)
     * [Array or List](#array)
     * [Custom SVG](#svg)
+    * [CSS to SVG Style](#css-to-svg-style)
 
 
 ## Opting Out
