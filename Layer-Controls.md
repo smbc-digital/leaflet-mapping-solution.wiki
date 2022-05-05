@@ -308,19 +308,40 @@ The style to use for the inline SVG style is a fairly straightforward translatio
 An SVG element can have style property set within.  This would/should mirror the style from the layer's style object.
 
 |  CSS   | SVG  | Translates to  |
-|--------|------|----------|
-| color  |stroke|  Border |
-|--------|------|----------|
-| weight |stroke-width|Border Width|
-|--------|-------|-----|
-|opacity |stroke-opacity| Border Opacity|
-|--------|-------|------|
-| dashArray | stroke-dasharray | Dash |
-|--------|-------|-------|
-| fillOpacity  | fill-opacity | Fill Opacity |
-|--------|-------|-------|
+|--------|------|----------------|
+| color  |stroke|  Border around edge of polygon or line colour if it's a line/path/polyline |
+| weight |stroke-width| Width of that border or thickness of the line |
+|opacity |stroke-opacity| Opacity of that border or line |
+| dashArray | stroke-dasharray | If the border or line needs a "dash" effect |
 | fillColor | fill | Fill Colour |
-|--------|-------|-------|
+| fillOpacity  | fill-opacity | Opacity of the fill colour of solid shapes |
+
+**example 1:** *for a standard square - Style Object from ./Styles*
+```
+{
+  color: '#33a02c',
+  weight: 1,
+  opacity: 0.25,
+  fillColor: '#33a02c',
+  fillOpacity: 0.25
+}
+```
+*Translates to;*
+`<rect style="fill:#33a02c;fill-opacity:0.25;stroke:#33a02c;stroke-width:1;stroke-opacity:0.25;" />`
 
 
-eg. <svg><square style="fill"/></svg>
+**example 2:** *( for a normal square that would look better as a dashed line ) - Style Object from ./Styles*
+```
+{
+  color: '#006d2c',
+  weight: 4,
+  opacity: 1, // Full colour, so not needed.
+  fillColor: '#fec44f', // As the opacity is set to 0, we can use "fill:none;" for our svg
+  fillOpacity: 0, // If this opacity is 0, it basically means "invisible".
+  dashArray: '7,7,7', // Could be just one number as they're all the same. Also, scaled better perhaps.. possible area for improvement.
+  dashOffset: '0' // Basically saying no offset, so not needed in the SVG style.
+}
+```
+*Translates to;*
+`<polyline style="fill:none;stroke:#006d2c;stroke-width:4;stroke-dasharray:7;" />`
+
