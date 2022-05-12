@@ -4,13 +4,70 @@ The Leaflet Mapping Solution is a client-side application, built in React.js, wh
 
 ## Contents
 - [Create a Map](#create-a-map)
-- [Add Style](#add-style)
-- [Add Popup](#add-popup)
+    - [WMS](#wms)
+        - [Add Popup](#add-popups-wms)
+    - [WFS](#wfs)
+        - [Add Style](#add-style)
+        - [Add Popup](#add-popups-wfs)
 - [Open map at Lat/Lng](#open-map-at-specific-latitudelongitude)
 
 
 ## Create a map
-1) Add ./Configuration/**example-map** folder to the solution _( where **example-map** is the name of your new map that will resolve to that url )_
+There are two kinds of maps supported by this application, which are base on two GeoServer services. The first is [WMS](#wms), which is a standard map service providing images that overlay a map, that comes with it's own style. The second is [WFS](#wfs) which retrieves a data set, and can expose more communication api's with GeoServer, if enabled. This data set of features is applied to the map, and styled from a ./Style/index.js file in the map folder.
+
+### WMS
+1) Add ./Configuration/**example-map** folder to the solution ( where **example-map** is the name of your new map that will resolve to that url )
+2) Add export default = { Map }
+
+
+#### Add Popups WMS
+There are two options for adding a popup to your layer.
+**Option 1.**
+  * Add ./Configuration/example-map/**Popups** folder to the solution in your example-map folder
+  * Add ./Configuration/example-map/Popups/**index.js** file to the Popups folder
+  * Add `const feature_name_popup = (properties) => { return <div>{popup -stuff}<\div>}` which will be a function binding a smbc-styled popup to the layer. eg.
+
+```
+const feature_name_popup = (properties) => {
+  return `<div class="smbc-map__item">
+    <div class="smbc-map__item__header__block">
+      <i class="fas fa-{layer-symbol} smbc-map__item__header__block__icon" aria-hidden="true"></i>
+      <span class="smbc-map__item__header__block__title">Title of popup for this Layer</span>
+    </div>
+    <div class="smbc-map__item__body">
+      <p>Key 01: ${properties.value01}</p>
+      <p>Key 02: ${properties.value02}</p>
+    </div>
+  </div>`
+ }
+```
+
+```
+export {
+  feature_name_popup
+}
+```
+
+This can then be imported into you map configuration file 'index.js', and used in the layerOptions.popup property. eg.
+
+```
+import { feature_name_popup} from "./Popups";
+```
+
+```
+{
+  key: "Title of Layer",
+  url: "https://my.website.co.uk/geoserver...",
+  layerOptions: {
+    popup: feature_name_popup
+  }
+}
+```
+
+
+
+### WFS
+1) Add ./Configuration/**example-map** folder to the solution ( where **example-map** is the name of your new map that will resolve to that url )
 2) Add ./Configuration/example-map/**index.js** file to that map folder. As a minimum map, the index.js file must have a default JavaScript object being exported. eg.
 
 ```
@@ -34,7 +91,7 @@ Read more at:
 
 
 
-## Add Style
+#### Add Style
 1) Add ./Configuration/example-map/**Styles** folder to the solution in your example-map folder
 2) Add ./Configuration/example-map/Styles/**index.js** file to the Styles folder
 3) Typically you would define a `const variable_name_for_layer_style = { }` object with css key-value pairs, and then at the bottom of the file add an export statement. eg.
@@ -70,7 +127,7 @@ import { variable_name_for_layer_style } from "./Styles";
 }
 ```
 
-### Style as a function
+#### Style as a function
 The style object we wrote before could be a function, taking in some information from the feature within a layer, and thus determining a different style set, or individual property.
 eg.
 
@@ -119,7 +176,7 @@ import { variable_name_for_layer_style } from "./Styles";
 ```
 
 
-## Add Popup
+#### Add Popups WFS
 Very similar to how the "Styles" is working.  Based on the Leaflet "onEachFeature" function which allows us to pass a function to the layer, based on the features within.
 1) Add ./Configuration/example-map/**Popups** folder to the solution in your example-map folder
 2) Add ./Configuration/example-map/Popups/**index.js** file to the Popups folder
