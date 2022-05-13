@@ -16,8 +16,28 @@ The Leaflet Mapping Solution is a client-side application, built in React.js, wh
 There are two kinds of maps supported by this application, which are base on two GeoServer services. The first is [WMS](#wms), which is a standard map service providing images that overlay a map, that comes with it's own style. The second is [WFS](#wfs) which retrieves a data set, and can expose more communication api's with GeoServer, if enabled. This data set of features is applied to the map, and styled from a ./Style/index.js file in the map folder.
 
 ### WMS
-1) Add ./Configuration/**example-map** folder to the solution ( where **example-map** is the name of your new map that will resolve to that url )
-2) Add export default = { Map }
+1) **Add Folder**: ./Configuration/**example-map** to the solution _( where **example-map** is the name of your new map that will resolve to that url )_
+2) **Add File:** ./Configuration/example-map/**index.js** to that folder. _( A minimum map must have a default JavaScript object being exported. eg. )_
+    * `export default { Map: {}, DynamicData: [], ... }` see [Map Config](https://github.com/smbc-digital/leaflet-mapping-solution/wiki/Map-Configuration-(-default-values-)) for more map config values.
+
+WMS Maps require the `url:` property to be set as `'wms'`, and some `layers: 'layer_one,layer_two'`, comma separated, but **at least one** layer by name, set within the `layerOptions:` object.
+eg.
+```
+export default {
+  Map: { },
+  Tiles: { Token: '3G26OzBg7XRROryDwG1o1CZRmIx66ulo' },
+  LayerControlOptions: { keyGraphic: true },
+  DynamicData: 
+  [
+    {
+      key: 'Planning Applications',
+      url: 'wms',
+      layerOptions: {
+        layers: 'con29:planning_applications_con29'
+      }
+  ]
+}
+```
 
 
 #### Add Popups WMS
@@ -207,7 +227,7 @@ export {
 This can then be imported into you map configuration file 'index.js', and used in the layerOptions.style property. eg.
 
 ```
-import { feature_name_popup} from "./Popups";
+import { feature_name_popup } from "./Popups";
 ```
 
 ```
