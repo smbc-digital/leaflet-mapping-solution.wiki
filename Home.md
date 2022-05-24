@@ -42,6 +42,7 @@ export default {
 
 #### Add Popups WMS
 There are two options for adding a popup to your layer.
+
 **Option 1.**
   * Add ./Configuration/example-map/**Popups** folder to the solution in your example-map folder
   * Add ./Configuration/example-map/Popups/**index.js** file to the Popups folder
@@ -84,6 +85,29 @@ import { feature_name_popup} from "./Popups";
 }
 ```
 
+
+**Option 2.**
+You can pass an object directly into the layerOptions popup.  This needs a icon ( currently using fa fa-{icon-name} ), and a body object, which will resolve as above to a key & value; the value being taken from the returned feature info. The only benefit is perhaps visibility for maps without too many layers.
+eg.
+```
+{
+  key: "Title of Layer",
+  url: "https://my.website.co.uk/geoserver...",
+  layerOptions: {
+    popup: {
+      icon: 'fa fa-building',
+      body: {
+        'Planning Application No.': 'refval',
+        'Address': 'address',
+        'App Type': 'application_type',
+        'Proposal': 'proposal',
+        'Decision': 'decision',
+        'Decision Date': 'decision_date'
+      }
+    }
+  }
+}
+```
 
 
 ### WFS
