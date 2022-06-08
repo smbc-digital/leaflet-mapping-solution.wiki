@@ -1,6 +1,7 @@
 The Leaflet Mapping Solution is a client-side application, built in React.js, which sits between a [GeoServer](https://geoserver.org/) and [Leaflet.js](https://leafletjs.com/index.html). It consists of a base solution to render a map, which can be configured. Each map is a "config" folder stored in the [Configuration](https://github.com/smbc-digital/leaflet-mapping-solution/tree/master/Configuration) folder, within the repository, which gets bundled through WebPack and deployed to each individual map's S3 bucket through GitHub Actions.
 
 - See [README.md](https://github.com/smbc-digital/leaflet-mapping-solution#readme) for how to use/launch locally
+- See [Technical Section](https://github.com/smbc-digital/leaflet-mapping-solution/wiki/Technical) for a deeper dive into the codebase
 
 ## Contents
 - [Create a Map](#create-a-map)
