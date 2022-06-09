@@ -168,5 +168,6 @@ LayerControlOptions: { groupCheckboxes: true },
 [Back to top](#)
 
 ### Search
+This is a class that extends Leaflet.Control. It basically constructs the "Search Bar" you see in the top middle of the map ( although even that is configurable ). This extension method was created so we could use our Stockport address from our database... I'm not sure on this Extension method as I haven't really had much to do with it. 
 
 [Back to top](#)
