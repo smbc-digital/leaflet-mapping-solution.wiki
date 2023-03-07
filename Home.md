@@ -269,5 +269,5 @@ import { feature_name_popup } from "./Popups";
 ## Open map at specific latitude/longitude
 If you provide a `lat/lng` as a query parameter, the map will load at those coordinates.
 ```
-https://maps.stockport.gov.uk/example-map?lat=53.391&lng=-2.125
+https://maps.stockport.gov.uk/contact-centre/index.html?lat=53.39178523054496&lng=-2.1250825827672775
 ```
