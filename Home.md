@@ -271,3 +271,15 @@ If you provide a `lat/lng` as a query parameter, the map will load at those coor
 ```
 https://maps.stockport.gov.uk/contact-centre/index.html?lat=53.39178523054496&lng=-2.1250825827672775
 ```
+
+
+## Tech notes
+npm install
+npm run start
+
+issues? got to chrome and remove "localhost" from chrome://net-internals/#hsts
+"Delete domain security policies"
+
+change the default map being shown in in the webpack.dev.config.js  path to const solution = '[name the map]'
+
+
