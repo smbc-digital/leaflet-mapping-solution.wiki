@@ -284,6 +284,13 @@ chrome://net-internals/#hsts
 
 "Delete domain security policies"
 
+you may also need to run
+
+export NODE_OPTIONS=--openssl-legacy-provider
+
+if it's erroring on the run.... before npm run start
+
+
 change the default map being shown in in the webpack.dev.config.js  path to const solution = '[name the map]'
 
 
