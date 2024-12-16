@@ -173,37 +173,40 @@ This is a class that extends Leaflet.Control. It basically constructs the "Searc
 ## Searching API.OS.UK
 The search box submission is taken and used as a search term to the following url in helpers.js
 
-const fetchAddressData = (rawSearchTerm, callResponse) => {
-  fetch(`**https://api.os.uk/search/places/v1/find?query=${rawSearchTerm}&fq=local_custodian_code:4235&fq=CLASSIFICATION_CODE:R* CLASSIFICATION_CODE:R* CLASSIFICATION_CODE:C*&key=b8uAAAo0AA8nPPCO37NG0GPKw7g8w53G&dataset=LPI&output_srs=EPSG:4326**`)
-  .then(res => res.json()) 
-  .then(response => {
-    console.log(response) 
-    const sortedResults = response.results
-    .filter(item => item.LPI.MATCH >= 0.3)
-    .sort((a, b) => {
-      if (b.LPI.MATCH !== a.LPI.MATCH) {
-        return b.LPI.MATCH - a.LPI.MATCH
-      }
+**https://api.os.uk/search/places/v1/find?query=${rawSearchTerm}&fq=local_custodian_code:4235&fq=CLASSIFICATION_CODE:R* CLASSIFICATION_CODE:R* CLASSIFICATION_CODE:C*&key=b8uAAAo0AA8nPPCO37NG0GPKw7g8w53G&dataset=LPI&output_srs=EPSG:4326**
 
-      if (a.LPI.PAO_START_NUMBER !== b.LPI.PAO_START_NUMBER) {
-        return a.LPI.PAO_START_NUMBER - b.LPI.PAO_START_NUMBER
-      }
 
-      return a.LPI.sao_start_number - b.LPI.sao_start_number
-    })
-      .map(item => {
+`const fetchAddressData = (rawSearchTerm, callResponse) => {`
+  `fetch(`https://api.os.uk/search/places/v1/find?query=${rawSearchTerm}&fq=local_custodian_code:4235&fq=CLASSIFICATION_CODE:R* CLASSIFICATION_CODE:R* CLASSIFICATION_CODE:C*&key=b8uAAAo0AA8nPPCO37NG0GPKw7g8w53G&dataset=LPI&output_srs=EPSG:4326`)`
+  `.then(res => res.json()) `
+  `.then(response => {`
+    `console.log(response) `
+    `const sortedResults = response.results`
+    `.filter(item => item.LPI.MATCH >= 0.3)`
+    `.sort((a, b) => {`
+      `if (b.LPI.MATCH !== a.LPI.MATCH) {`
+        `return b.LPI.MATCH - a.LPI.MATCH`
+      `}`
 
-        const address = item.LPI.ADDRESS.replace(/\r\n/g, ', ').trim()
-        const latlng = [item.LPI.LAT, item.LPI.LNG]
-        return { loc: latlng, title: address } 
-      })
+      `if (a.LPI.PAO_START_NUMBER !== b.LPI.PAO_START_NUMBER) {`
+        `return a.LPI.PAO_START_NUMBER - b.LPI.PAO_START_NUMBER`
+      `}`
+
+      `return a.LPI.sao_start_number - b.LPI.sao_start_number`
+    `})`
+      `.map(item => {`
+
+        `const address = item.LPI.ADDRESS.replace(/\r\n/g, ', ').trim()`
+        `const latlng = [item.LPI.LAT, item.LPI.LNG]`
+        `return { loc: latlng, title: address } `
+      `})`
     
-    callResponse(sortedResults)
-  })
-  .catch(error => {
-    console.error('An error occurred on the search lookup:', error)
-  })
-} 
+    `callResponse(sortedResults)`
+  `})`
+  `.catch(error => {`
+    `console.error('An error occurred on the search lookup:', error)`
+  `})`
+`} `
 
 It is then filtered and sorted based on the LPI.MATCH response and then the PAO_START_NUMBER and SAO_START_NUMBER . 
 
